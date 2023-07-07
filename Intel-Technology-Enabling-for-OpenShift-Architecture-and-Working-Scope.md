@@ -1,11 +1,11 @@
-# Overview 
+# Overview
 
-Intel® Technology Enabling for OpenShift* project provides Intel Data Center hardware features provisioning technologies with [Red Hat OpenShift Container Platform (RHOCP)](https://www.redhat.com/en/technologies/cloud-computing/openshift/container-platform). The technology to deploy and manage the [End-to-End (E2E) solutions](http://../Documentation%20Factory/link%20to%20end2end%20solutions) as well as the related [reference workloads](http://../Documentation%20Factory/reference%20workload) for these features is also included in the project. These Intel data center hardware features include, but are not limited to, (features in bold have been released or work in progress) Intel® Software Guard Extensions (Intel® SGX), Intel® Data Center GPU Flex Series, Intel® QuickAssist Technology (Intel® QAT), Intel® Data Center GPU Max Series, Intel® Data Streaming Accelerator (Intel® DSA), Intel® In-Memory Analytics Accelerator (Intel® IAA) and [Intel® Trust Domain Extensions (Intel® TDX) etc.](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-trust-domain-extensions.html)
+Intel® Technology Enabling for OpenShift* project provides Intel data center hardware features provisioning technologies with [Red Hat OpenShift Container Platform (RHOCP)](https://www.redhat.com/en/technologies/cloud-computing/openshift/container-platform). The technology to deploy and manage the end-to-end (E2E) solutions as well as the related reference workloads for these features is also included in the project. These Intel data center hardware features include, but are not limited to, (note: features in bold have been released or work in progress) Intel® Software Guard Extensions (Intel® SGX), Intel® Data Center GPU Flex Series, Intel® QuickAssist Technology (Intel® QAT), Intel® Data Center GPU Max Series, Intel® Data Streaming Accelerator (Intel® DSA), Intel® In-Memory Analytics Accelerator (Intel® IAA), and [Intel® Trust Domain Extensions (Intel® TDX).](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-trust-domain-extensions.html) 
 
-Figure-1 demonstrates the architecture and working scope of the project.
+Figure 1 demonstrates the architecture and working scope of the project.
 ![Intel Technology Enabling for OpenShift Architecture](https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/Intel-Technology-Enabling-for-OpenShift-Architecture.png)
 <div align="center">
-  Figure-1 Intel Technology Enabling for OpenShift Architecture 
+  Figure 1 Intel Technology Enabling for OpenShift Architecture 
 </div>
 
 # Architecture Options
@@ -23,15 +23,13 @@ Vertical architecture implements an operator for each feature. Normally the oper
   Figure-2 Operator architecture options 
 </div>
 
-To provision variable hardware features and different end-to-end solutions, Horizontal Architecture is a good option. This architecture is more extensible and configurable. Each operator is designed for a specific layer of function. All the features, including new ones, can leverage the same operator just by adding a new CR (or modifying an existing CR) from the operator CRD. A new operator can be added to support the new function without inference the other operators. Furthermore, since the operator is normally designed for the general function, it can be implemented as a general Kubernetes upstream solution which can be downstream and used by most of the Kubernetes platforms. 
+To provision variable hardware features and different end-to-end solutions, horizontal architecture is a good option. This architecture is more extensible and configurable. Each operator is designed for a specific layer of function. All the features, including new ones, can leverage the same operator just by adding a new CR (or modifying an existing CR) from the operator CRD. A new operator can be added to support the new function without interference from the other operators. Furthermore, since the operator is normally designed for the general function, it can be implemented as a general Kubernetes upstream solution, which can be downstreamed and used by most of the Kubernetes platforms. 
 
-With Vertical Architecture, the operator is designed for a specific hardware feature. All the functions needed to provision the feature will be handled by a single operator. Normally only a single CR needs to be created to manage the software stacks to provision the specialized hardware feature. Compared with Horizontal Architecture, the implementation is simpler, more straightforward, and easy to maintain and configure. 
+With vertical architecture, the operator is designed for a specific hardware feature. All the functions needed to provision the feature are handled by a single operator. Normally, only a single CR needs to be created to manage the software stacks to provision the specialized hardware feature. Compared with horizontal architecture, the implementation is simpler, more straight-forward, and easy to maintain and configure. 
 
-If the requirement is to only focus on a single hardware feature then Vertical Architecture is the better option. If multiple hardware features need to be supported, Horizontal Architecture is the preferred option. 
+If the requirement is to only focus on a single hardware feature, then vertical architecture is the better option. If multiple hardware features need to be supported, horizontal architecture is the preferred option. 
 
-To support the different accelerators the Intel Technology Enabling for OpenShift project 
- 
-From Figure 1, we know that horizontal Architecture is used by Intel Technology Enabling for the OpenShift project. 
+To support the multiple accelerators, from Figure 1, you can see that horizontal architecture is used by the Intel Technology Enabling for OpenShift project.
 
 # Upstream First Policy 
 
@@ -41,17 +39,17 @@ Although Intel Technology Enabling for OpenShift is the downstream project for R
 
 Firstly, the general K8s upstream solutions and projects are preferred by this project compared with the RHOCP specific solutions. 
 
-Secondly, all bug fixes and new feature implementations must be processed at the specific upstream project and then downstream to RHOCP before it can be used by this project. None of the upstream projects will be forked, and no specific patches will be maintained in the project. 
+Secondly, all bug fixes and new feature implementations must be processed at the specific upstream project and then downstreamed to RHOCP before it can be used by this project. None of the upstream projects will be forked, and no specific patches will be maintained in the project. 
 
-Thirdly, all the project development, maintenance, and support effort will follow the general open-source process on GitHub. Any contribution including feature requests, bug reports, pull requests, etc. is welcomed. 
+Thirdly, all the project development, maintenance, and support effort follows the general open source process on GitHub. Any contribution including feature requests, bug reports, pull requests etc. is welcomed. 
 
-So, this project can fully contribute and leverage the open-source community to build a consolidated Intel technology-based ecosystem to facilitate users in adopting and using these technologies in data center and edge computing workload solutions.  
+So, this project can fully contribute and leverage the open source community to build a consolidated Intel technology-based ecosystem that facilitates users to adopt and use these technologies in data center and edge computing workload solutions.  
 
-Figure-3 demonstrates the open-source community ecosystem where Intel Technology Enabling for OpenShift project reinforces the upstream first policy.
+Figure 3 demonstrates the open source community ecosystem where the Intel Technology Enabling for OpenShift project reinforces the upstream first policy. 
 
 ![Operator architecture options](https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/Ecosystem.png)
 <div align="center">
-  Figure -3 Intel Technology Enabling for OpenShift Ecosystem 
+  Figure 3 Intel Technology Enabling for OpenShift Ecosystem 
 </div>
 
 # Architecture Description 
@@ -96,6 +94,6 @@ See detail about Intel AI inference end-to-end solution
 
 # Reference Workload 
 
-Reference workloads can be used by customers as the reference to use one or multiple Intel technologies in their solutions. The Intel Technology Enabling for OpenShift project also is driven by the workloads. That means, from the workload, the gaps in end-to-end solutions and provisioning stack can be figured out easily. Discussing general solutions to bridge gaps among all the stakeholders can be effectively processed in the open-source community. 
+Reference workloads can be used by customers as the reference to use one or multiple Intel technologies in their solutions. The Intel Technology Enabling for OpenShift project also is driven by the workloads. That means, from the workload, the gaps in end-to-end solutions and the provisioning stack can be figured out easily. Discussing general solutions to bridge gaps among all the stakeholders can be effectively processed in the open source community. 
 
-The large language model (LLM) is planned for a future release post the GA (1.0.0) releases. This inference workload is based on Intel® Data Center GPU 170/140 cards, Intel® 4th Gen Intel® Xeon® Scalable processors, and Intel Inference end-to-end solution with RHOCP. 
+The large language model (LLM) is planned for a future release after the GA (1.0.0) releases. This inference workload is based on Intel® Data Center GPU 170/140 cards,  4th Gen Intel® Xeon® Scalable processors, and Intel Inference end-to-end solution with RHOCP.   
