@@ -1,5 +1,5 @@
 # Introduction
-Fast runtime GPU provisioning enables streamlined GPU provisioning in seconds with no reboots using pre-built driver containers. This feature eliminates any dependency on machine configuration which triggers reboot. Instead, the required operations are performed at runtime. Ultimately, the deployment process is simplified and accelerated.
+Fast runtime GPU provisioning enables streamlined GPU provisioning in seconds with no reboots using pre-built driver containers. The feature eliminates any dependency on machine configuration which triggers reboot, an expensive operation. Instead, the required operations are performed at runtime. This leads to a simplified and accelerated deployment process.
 
 # Details
 In order to achieve this in the 1.2.1 release, 2 KMM features were leveraged. The first is setting the firmware search path on the fly which is required to load the out of tree firmware binaries on RHCOS. KMM writes the alternative firmware search path to sysfs right before loading the out-of-tree drivers. Second, KMM removes in-tree intel_vsec driver on the fly which is required prior to loading the out-of-tree equivalent. Previously, both of these operations required a machine configuration which triggered unnecessary reboots. 
