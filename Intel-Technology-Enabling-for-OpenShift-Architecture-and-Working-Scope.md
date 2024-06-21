@@ -23,13 +23,13 @@ The Special Resource Operator architecture implements a monolithic operator for 
   Figure-2 Operator architecture options 
 </div>
 
-To provision variable hardware features and different end-to-end solutions, horizontal architecture is a good option. This architecture is more extensible and configurable. Each operator is designed for a specific layer of function. All the features, including new ones, can leverage the same operator just by adding a new CR (or modifying an existing CR) from the operator CRD. A new operator can be added to support the new function without interference from the other operators. Furthermore, since the operator is normally designed for the general function, it can be implemented as a general Kubernetes upstream solution, which can be downstreamed and used by most of the Kubernetes platforms. 
+To provision variable hardware features and different end-to-end solutions, General Operators architecture is a good option. This architecture is more extensible and configurable. Each operator is designed for a specific layer of function. All the features, including new ones, can leverage the same operator just by adding a new CR (or modifying an existing CR) from the operator CRD. A new operator can be added to support the new function without interference from the other operators. Furthermore, since the operator is normally designed for the general function, it can be implemented as a general Kubernetes upstream solution, which can be down streamed and used by most of the Kubernetes platforms. 
 
-With vertical architecture, the operator is designed for a specific hardware feature. All the functions needed to provision the feature are handled by a single operator. Normally, only a single CR needs to be created to manage the software stacks to provision the specialized hardware feature. Compared with horizontal architecture, the implementation is simpler, more straight-forward, and easy to maintain and configure. 
+With Special Resource Operator architecture, the operator is designed for a specific hardware feature. All the functions needed to provision the feature are handled by a single Monolithic operator. Normally, only a single CR needs to be created to manage the software stacks to provision the specialized hardware feature. Compared with the General Operator architecture, the implementation is simpler, more straightforward, and easy to maintain and configure. 
 
-If the requirement is to only focus on a single hardware feature, then vertical architecture is the better option. If multiple hardware features need to be supported, horizontal architecture is the preferred option. 
+If just focusing on a single hardware feature, the Monolithic Special Resource Operator architecture is the better option. If multiple hardware features need to be supported, The General Operators architecture is the preferred option. 
 
-To support the multiple accelerators, from Figure 1, you can see that horizontal architecture is used by the Intel Technology Enabling for OpenShift project.
+To provision several accelerators, according to Figure 1, the General Operators architecture is used by the Intel Technology Enabling for OpenShift project.
 
 # Upstream First Policy 
 
