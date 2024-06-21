@@ -1,6 +1,12 @@
 # Overview
 
-Intel® Technology Enabling for OpenShift* project provides Intel data center hardware features provisioning technologies with [Red Hat OpenShift Container Platform (RHOCP)](https://www.redhat.com/en/technologies/cloud-computing/openshift/container-platform). The technology to deploy and manage the end-to-end (E2E) solutions as well as the related reference workloads for these features is also included in the project. These Intel data center hardware features include, but are not limited to, (note: features in bold have been released or work in progress) Intel® Software Guard Extensions (Intel® SGX), Intel® Data Center GPU Flex Series, Intel® QuickAssist Technology (Intel® QAT), Intel® Data Center GPU Max Series, Intel® Data Streaming Accelerator (Intel® DSA), Intel® In-Memory Analytics Accelerator (Intel® IAA), and [Intel® Trust Domain Extensions (Intel® TDX).](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-trust-domain-extensions.html) 
+The Intel Technology Enabling for OpenShift project provides Intel Data Center hardware feature-provisioning technologies with the [Red Hat OpenShift Container Platform (RHOCP)](https://www.redhat.com/en/technologies/cloud-computing/openshift/container-platform). The technology to deploy and manage Intel Enterprise AI End-to-End (E2E) solutions and the related reference workloads for these features are also included in the project.
+
+Intel AI hardware and optimized software solutions are integrated into Red Hat OpenShift AI for ease of provisioning and configuration. The [Habana AI Operator](https://catalog.redhat.com/software/container-stacks/detail/64342b3bcbfbb9a6588ce8dd?gs&q=habana) is used to provision Intel® Gaudi® accelerators and released on the Red Hat Ecosystem Catalog.
+
+Red Hat Distributed CI* (DCI) based CI/CD pipeline is leveraged to enable and test this E2E solution with each RHOCP release to ensure new features and improvements can be promptly available.
+
+The [Open Platform for Enterprise AI (OPEA)](https://github.com/opea-project) RAG workloads are used to validate and optimize Intel enterprise AI E2E solutions.
 
 Figure 1 demonstrates the architecture and working scope of the project.
 ![Intel Technology Enabling for OpenShift Architecture](https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/Intel-Technology-Enabling-for-OpenShift-Architecture.png)
