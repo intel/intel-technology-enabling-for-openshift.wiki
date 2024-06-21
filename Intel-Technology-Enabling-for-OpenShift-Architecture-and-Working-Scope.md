@@ -8,7 +8,6 @@ Red Hat Distributed CI* (DCI) based CI/CD pipeline is leveraged to enable and te
 
 The [Open Platform for Enterprise AI (OPEA)](https://github.com/opea-project) RAG workloads are used to validate and optimize Intel enterprise AI E2E solutions.
 
-Figure 1 demonstrates the architecture and working scope of the project.
 ![Intel Technology Enabling for OpenShift Architecture](https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/Intel-Technology-Enabling-for-OpenShift-Architecture.png)
 <div align="center">
   Figure 1 Intel Technology Enabling for OpenShift Architecture 
