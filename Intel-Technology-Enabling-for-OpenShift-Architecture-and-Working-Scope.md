@@ -10,11 +10,11 @@ Figure 1 demonstrates the architecture and working scope of the project.
 
 # Architecture Options
 
-OpenShift 4 is an [operator-focused platform](https://blog.openshift.com/openshift-4-a-noops-platform/). [The operator](https://www.redhat.com/en/technologies/cloud-computing/openshift/what-are-openshift-operators) is the key technology to provision and manage hardware and software resources on OpenShift. To support the provisioning of variable hardware features and end-to-end solutions for user scenarios, the architecture must be highly extensible and configurable. 
+OpenShift 4 is an [operator-focused platform](https://blog.openshift.com/openshift-4-a-noops-platform/). [The operator](https://www.redhat.com/en/technologies/cloud-computing/openshift/what-are-openshift-operators) is the key technology to provision and manage hardware and software resources on OpenShift. The architecture must be highly extensible and configurable to support the provision of variable hardware features and end-to-end solutions for user scenarios. 
 
-There are two architecture options. One is General Operators architecture, and the other is Monolithic Special Resource Operator architecture. See figure-2 Operator architecture options 
+There are two architecture options. One is the General Operators - Horizontal architecture, and the other is the monolithic Special Resource Operator - Vertical architecture. See figure-2 Operator architecture options 
 
-The General Operators architecture divides the provisioning stack into several layers of functions, each General operator handles a layer of function. To provision a specific feature, the specific custom resources (CRs) that come from the custom resource definitions (CRDs) need to be created and managed by the operators on the different layers. This design is based on the layer of abstractions. Normally, the up-layer functions depend on the functions from the low-layer. 
+The General Operators architecture divides the provisioning stack into several layers of functions, each General operator handles a layer of function. To provision a specific feature, the particular custom resources (CRs) that come from the custom resource definitions (CRDs) need to be created and managed by the operators on the different layers. This design is based on the layer of abstractions. Normally, the up-layer functions depend on functions from the low-layer. 
 
 The Special Resource Operator architecture implements a monolithic operator for each feature. Normally the monolithic operators are independent from each other. The operator includes all the functions needed to provision the specific feature according to a single CR from the operator CRD.
 
@@ -23,7 +23,7 @@ The Special Resource Operator architecture implements a monolithic operator for 
   Figure-2 Operator architecture options 
 </div>
 
-To provision variable hardware features and different end-to-end solutions, General Operators architecture is a good option. This architecture is more extensible and configurable. Each operator is designed for a specific layer of function. All the features, including new ones, can leverage the same operator just by adding a new CR (or modifying an existing CR) from the operator CRD. A new operator can be added to support the new function without interference from the other operators. Furthermore, since the operator is normally designed for the general function, it can be implemented as a general Kubernetes upstream solution, which can be down streamed and used by most of the Kubernetes platforms. 
+To provision variable hardware features and different end-to-end solutions, General Operators architecture is a good option. This architecture is more extensible and configurable. Each operator is designed for a specific layer of function. All the features, including new ones, can leverage the same operator just by adding a new CR (or modifying an existing CR) from the operator CRD. A new operator can be added to support the new function without interference from the other operators. Furthermore, since the operator is normally designed for the general function, it can be implemented as a general Kubernetes upstream solution, which can be downstreamed and used by most of the Kubernetes platforms. 
 
 With Special Resource Operator architecture, the operator is designed for a specific hardware feature. All the functions needed to provision the feature are handled by a single Monolithic operator. Normally, only a single CR needs to be created to manage the software stacks to provision the specialized hardware feature. Compared with the General Operator architecture, the implementation is simpler, more straightforward, and easy to maintain and configure. 
 
