@@ -12,11 +12,11 @@ Figure 1 demonstrates the architecture and working scope of the project.
 
 OpenShift 4 is an [operator-focused platform](https://blog.openshift.com/openshift-4-a-noops-platform/). [The operator](https://www.redhat.com/en/technologies/cloud-computing/openshift/what-are-openshift-operators) is the key technology to provision and manage hardware and software resources on OpenShift. To support the provisioning of variable hardware features and end-to-end solutions for user scenarios, the architecture must be highly extensible and configurable. 
 
-There are two architecture options. One is horizontal architecture, the other is vertical architecture. See figure-2 Operator architecture options 
+There are two architecture options. One is General Operators architecture, and the other is Monolithic Special Resource Operator architecture. See figure-2 Operator architecture options 
 
-Horizontal architecture divides the provisioning stack into several layers of functions, each operator handles a layer of function. To provision a specific feature, the specific custom resources (CRs) that come from the custom resource definitions (CRDs) need to be created and managed by the operators on the different layers. This design is based on the layer of abstractions. Normally, the up-layer functions depend on the functions from the low layer 
+The General Operators architecture divides the provisioning stack into several layers of functions, each General operator handles a layer of function. To provision a specific feature, the specific custom resources (CRs) that come from the custom resource definitions (CRDs) need to be created and managed by the operators on the different layers. This design is based on the layer of abstractions. Normally, the up-layer functions depend on the functions from the low-layer. 
 
-Vertical architecture implements an operator for each feature. Normally the operators are independent from each other. The feature operator includes all the functions needed to provision the specific feature according to a single CR from the operator CRD.
+The Special Resource Operator architecture implements a monolithic operator for each feature. Normally the monolithic operators are independent from each other. The operator includes all the functions needed to provision the specific feature according to a single CR from the operator CRD.
 
 ![Operator architecture options](https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/Operator-Architecture-Options.png)
 <div align="center">
