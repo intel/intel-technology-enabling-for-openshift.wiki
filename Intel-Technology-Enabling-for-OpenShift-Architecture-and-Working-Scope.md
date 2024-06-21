@@ -81,7 +81,10 @@ Intel Data Center GPU Driver for OpenShift project is used to build and release 
 
 - [Intel Device Plugins for Kubernetes](https://github.com/intel/intel-device-plugins-for-kubernetes)  
 
+
 End-to-end solutions depend on the specific hardware features. The Intel AI Inference End-to-end solution has been added into Intel Technology Enabling for OpenShift 1.0.0 release. Other end-to-end solutions will be added step by step in future releases. 
+
+
 
 # Intel AI Inference E2E Solution for OpenShift 
 
