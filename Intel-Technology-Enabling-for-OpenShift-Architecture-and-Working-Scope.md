@@ -79,14 +79,17 @@ See [these details](https://github.com/intel/intel-technology-enabling-for-opens
 
 Intel Data Center GPU Driver for OpenShift project is used to build and release Intel Data Center GPU driver container images for RHOCP. 
 
-- [Intel Device Plugins for Kubernetes](https://github.com/intel/intel-device-plugins-for-kubernetes)  
+- [Intel Device Plugins Operator](https://github.com/intel/intel-device-plugins-for-kubernetes)  
+Intel Device Plugins are utilized to advertise Intel hardware features (resources) to a Red Hat OpenShift Container Platform (RHOCP) Cluster. This allows workloads running on pods deployed within the clusters to leverage these features. To handle the deployment and lifecycle of these device plugins, the [Intel Device Plugins Operator](https://catalog.redhat.com/software/container-stacks/detail/61e9f2d7b9cdd99018fc5736) is used
+
+- [Habana AI Operator](https://catalog.redhat.com/software/container-stacks/detail/64342b3bcbfbb9a6588ce8dd?gs&q=habana)
+It is used to provision Intel® Gaudi® accelerators with OpenShift. The General Operators including NFD Operator, MCO, KMM Operator are leveraged by this operator. 
+
+# End-to-End Solutions
+Intel End-to-end solutions depend on the specific hardware features. The Intel Enterprise AI e2e solution Inference part has been added into Intel Technology Enabling since OpenShift 1.0.0 release. the whole Intel Enterprise AI e2e solution will be added step by step in future releases. 
 
 
-End-to-end solutions depend on the specific hardware features. The Intel AI Inference End-to-end solution has been added into Intel Technology Enabling for OpenShift 1.0.0 release. Other end-to-end solutions will be added step by step in future releases. 
-
-
-
-# Intel AI Inference E2E Solution for OpenShift 
+## Intel AI Inference E2E Solution for OpenShift 
 
 Intel AI inference e2e solution for RHOCP is built upon Intel Data Center GPU Flex Series provisioning and Intel® Xeon® processors. The two following AI inference modes are used to test with Intel Data Center GPU card provisioning in this release: 
 
@@ -102,6 +105,6 @@ See detail about Intel AI inference end-to-end solution
 
 # Reference Workload 
 
-Reference workloads can be used by customers as the reference to use one or multiple Intel technologies in their solutions. The Intel Technology Enabling for OpenShift project also is driven by the workloads. That means, from the workload, the gaps in end-to-end solutions and the provisioning stack can be figured out easily. Discussing general solutions to bridge gaps among all the stakeholders can be effectively processed in the open source community. 
+Reference workloads can be used by customers as the reference to use one or multiple Intel technologies in their solutions. The Intel Technology Enabling for OpenShift project also is driven by the workloads. That means, from the workload, the gaps in end-to-end solutions and the provisioning stack can be figured out easily. Discussing general solutions to bridge gaps among all the stakeholders can be effectively processed in the open-source community. 
 
-The large language model (LLM) is planned for a future release after the GA (1.0.0) releases. This inference workload is based on Intel® Data Center GPU 170/140 cards,  4th Gen Intel® Xeon® Scalable processors, and Intel Inference end-to-end solution with RHOCP.   
+[Open Platform for Enterprise AI (OPEA)](https://github.com/opea-project) is the major reference workload for Intel Enterprise AI, from 1.3.1 release, this workload will be added. 
