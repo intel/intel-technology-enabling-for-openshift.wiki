@@ -4,7 +4,7 @@ When the containers need access to device files they usually need to run as root
 # Enabling rootless mode.
 This can be easily turned on by setting a variable in CRIO config. The variable is called `device_ownership_from_security_context` and we just need to set this to true. The CRIO config is in `/etc/crio/crio.conf`. But the good thing is we don't have to manually change this setting.
 
-In OpenShift there is a type of CR called 'ContainerRunTimeConfig'. We can just create this CR and apply using `oc apply` to enable this feature.
+In OpenShift there is a type of CR called `ContainerRunTimeConfig`. We can just create this CR and apply using `oc apply` to enable this feature.
 The sample CR is shown as below:
 
 ```
