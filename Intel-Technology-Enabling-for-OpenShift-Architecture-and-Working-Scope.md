@@ -62,21 +62,17 @@ Figure 3 demonstrates the open source community ecosystem where the Intel Techno
 To provision Intel hardware features on OCP, following open-source projects are used:  
 
 - [Node Feature Discovery](https://github.com/kubernetes-sigs/node-feature-discovery) (NFD), [NFD Operator](https://github.com/openshift/cluster-nfd-operator)   
-
 NFD operator is used to deploy and manage the NFD solutions on RHOCP. NFD is used to automatically detect the hardware resource and label the nodes for Hardware provisioning operation. See [these details](https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/nfd/README.md) for how NFD and the NFD Operator are used by this project. 
 
 - [Machine Config Operator](https://github.com/openshift/machine-config-operator) (MCO) 
-
 It is used to configure the [Red Hat Enterprise Linux CoreOS (RHCOS)](https://access.redhat.com/documentation/en-us/openshift_container_platform/4.12/html/architecture/architecture-rhcos) on the nodes. Since RHCOS is the only supported operating system for RHOCP the MCO project is the only RHOCP supported solutions used in this project. See [these details](https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/machine_configuration/README.md) for how MCO is used by this project. 
 
 - [Kernel Module Management](https://github.com/kubernetes-sigs/kernel-module-management) (KMM), [KMM Operator](https://github.com/rh-ecosystem-edge/kernel-module-management) 
-
 The KMM operator is used to manage the lifecycle of Intel Data Center GPU Driver containers. KMM is the upstream project for the KMM operator. 
 
 See [these details](https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/kmmo/README.md) for how the KMM operator is used to manage the pre-build Intel Data Center GPU Driver containers by this project. 
 
 - [Intel® Data Center GPU Driver for OpenShift*,](https://github.com/intel/intel-data-center-gpu-driver-for-openshift/tree/main/release) [Intel GPU Drivers](https://github.com/intel-gpu) 
-
 Intel Data Center GPU Driver for OpenShift project is used to build and release Intel Data Center GPU driver container images for RHOCP. 
 
 - [Intel Device Plugins Operator](https://github.com/intel/intel-device-plugins-for-kubernetes)  
