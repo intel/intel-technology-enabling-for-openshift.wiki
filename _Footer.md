@@ -1,4 +1,3 @@
-# WiKi page for Intel Enterprise AI Enabling for OpenShift
 ## [Intel Technology Enabling for OpenShift Architecture and Working Scope](https://github.com/intel/intel-technology-enabling-for-openshift/wiki/Intel-Technology-Enabling-for-OpenShift-Architecture-and-Working-Scope)
 The Intel Technology Enabling for OpenShift project provides Intel Data Center hardware feature-provisioning technologies with the [Red Hat OpenShift Container Platform (RHOCP)](https://www.redhat.com/en/technologies/cloud-computing/openshift/container-platform). The technology to deploy and manage Intel Enterprise AI End-to-End (E2E) solutions and the related reference workloads for these features are also included in the project.
 ## [Fast GPU Provisioning Technology](https://github.com/intel/intel-technology-enabling-for-openshift/wiki/Fast-GPU-Provisioning-Technology)
