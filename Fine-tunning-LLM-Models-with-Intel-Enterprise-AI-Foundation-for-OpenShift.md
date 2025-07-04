@@ -2,7 +2,7 @@
 
 # Architecutre
 
-# Infrastructure Detail
+# RoCE Network Infrastructure Detail
 
 # LLM fine-tuning example
 
