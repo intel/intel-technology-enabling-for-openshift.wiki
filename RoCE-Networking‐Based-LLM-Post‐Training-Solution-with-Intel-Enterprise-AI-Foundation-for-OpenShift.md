@@ -39,6 +39,10 @@ Now let’s describe the scalable and production-grade enterprise training solut
 # Intel Enterprise AI foundation for OpenShift Post-training Solution
 This end2end solution - comprising **Infrastructure**, **Intel AI Computing and Networking Provisioning with OpenShift** and **Intel Distributed Training Software with OpenShift AI** – is demonstrated in the diagram below.
 
+![Intel Technology Enabling for OpenShift Architecture](https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/Intel-Enterprise-AI-Foundation-for-OpenShift-Training-Solution.png)
+<div align="center">
+  Fig 1. Intel Enterprise AI foundation for OpenShift Training Solution 
+</div>
 
 ## Infrastructure
 The solution features two independent networks:
