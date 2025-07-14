@@ -9,7 +9,20 @@ Working in the AI area for years, we boldly envision that the next wave of innov
 
 To fulfill the vision, an efficient, affordable, scalable and production-grade enterprise training solution basing on Intel AI hardware & software technology seamlessly integrated with Red Hat AI platform is introduced in this paper.
 
-# Architecutre
+# Distributed Training & AI Network
+To efficiently post-train a Large Language Model (LLM), same with pre-training, we must balance **computation**, **communication**, and **memory** through **distributed parallelism algorithms**.
+
+As training clusters rapidly scale up to accommodate growing model sizes, various parallelism strategies—such as [**data parallelism (DP)**](https://nanotron-ultrascale-playbook.static.hf.space/index.html?section=high-level_overview#data_parallelism), [**tensor parallelism (TP)**](https://nanotron-ultrascale-playbook.static.hf.space/index.html?section=high-level_overview#tensor_parallelism), [**pipeline parallelism (PP)**](https://nanotron-ultrascale-playbook.static.hf.space/index.html?section=high-level_overview#pipeline_parallelism), [**Expert Parallelism (EP)**](https://nanotron-ultrascale-playbook.static.hf.space/index.html?section=high-level_overview#expert_parallelism) and [**context parallelism (CP)**](https://nanotron-ultrascale-playbook.static.hf.space/index.html?section=high-level_overview#context_parallelism) —have been developed, alongside optimizations like [**DeepSpeed ZeRO**](https://www.deepspeed.ai/tutorials/zero/) and [**PyTorch FSDP**](https://docs.pytorch.org/tutorials/intermediate/FSDP_tutorial.html). These techniques significantly improve training efficiency by maximizing the utilization of expensive hardware resources.
+
+Nowadays, these distributed training technologies are widely used not only for pre-training but also for post-training tasks, such as [**fine-tuning models on specialized data and reinforcement learning (RL) to enhance reasoning performance**](https://arxiv.org/abs/2203.02155).
+
+All of these algorithms rely on [**collective communication algorithms**](https://docs.habana.ai/en/latest/API_Reference_Guides/HCCL_APIs/Overview.html), which are supported by the underlying AI network. Thus, a reliable, low-latency, and high-throughput network—scaling both intra-node (scale-up) and inter-node (scale-out)—is critical for the overall post-training process.
+
+The major AI network technologies include **RoCE (RDMA over Converged Ethernet)** and InfiniBand.
+
+RoCE leverages existing Ethernet fabric and switches as the physical layer, with RoCEv2 building connectivity over traditional UDP/IP (network and transport layers). This cost-effective, reliable solution is very suitable for the post-training for Enterprise AI Area.
+
+Besides, [**Meta is also using RoCE to train the LLaMA models**](https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale/).
 
 # RoCE Network Infrastructure Detail
 
