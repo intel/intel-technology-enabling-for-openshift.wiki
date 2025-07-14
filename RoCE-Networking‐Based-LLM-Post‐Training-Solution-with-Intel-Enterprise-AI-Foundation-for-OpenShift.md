@@ -24,7 +24,17 @@ RoCE leverages existing Ethernet fabric and switches as the physical layer, with
 
 Besides, [**Meta is using RoCE to train the LLaMA models**](https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale/).
 
-# RoCE Network Infrastructure Detail
+# Intel AI Technologies for Distributed Training
+Intel delivers a full suite of cost-effective, scalable and high-performance computing, networking, and memory solutions optimized for distributed parallel training in enterprise AI environments.
+
+[Intel® Gaudi® AI Accelerators](https://docs.habana.ai/en/latest/Gaudi_Overview/Gaudi_Architecture.html), tailored for distributed parallel training workloads, feature a heterogeneous architecture comprising a cluster of fully programmable VLIW SIMD Tensor Processing Cores (TPCs) and a configurable Matrix Math Engine, along with onboard HBM2E memory and local SRAM.
+
+As the first AI accelerator featuring built-in RoCE-v2 engines on-chip, it delivers unified "scaling via standard Ethernet switches. Its three-tier network topology supports flexible cluster scaling—from 2 worker nodes (16 accelerators) up to 512 nodes (4,096 accelerators)—addressing diverse workload requirements
+
+These Gaudi computing and networking resources have been provisioned on OpenShift/Kubernetes with OpenShift/Kubernetes Operator technology.
+The parallel training algorithms, together with the Collective Communication Library (CCL), have been integrated into Gaudi software, which is seamlessly provisioned with Red Hat OpenShift AI.
+
+Now let’s describe the scalable and production-grade enterprise training solution in detail.
 
 # LLM fine-tuning example
 
