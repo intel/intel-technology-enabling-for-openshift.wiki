@@ -22,7 +22,7 @@ The major AI network technologies include **RoCE (RDMA over Converged Ethernet)*
 
 RoCE leverages existing Ethernet fabric and switches as the physical layer, with RoCEv2 building connectivity over traditional UDP/IP (network and transport layers). This cost-effective, reliable solution is very suitable for the post-training for Enterprise AI Area.
 
-Besides, [**Meta is also using RoCE to train the LLaMA models**](https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale/).
+Besides, [**Meta is using RoCE to train the LLaMA models**](https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale/).
 
 # RoCE Network Infrastructure Detail
 
