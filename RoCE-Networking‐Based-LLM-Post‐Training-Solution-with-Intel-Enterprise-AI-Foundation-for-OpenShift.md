@@ -73,4 +73,16 @@ A there-ply network configuration is demonstrated in below diagram.
 </div> 
 
 Red Hat OpenShift Container Platform is a production-grade Kubernetes solution widely adopted by Cloud Service Providers (CSPs) and enterprise users. In this solution, high availability is typically achieved using three Intel Xeon CPU-based nodes as control plane nodes. For OpenShift provisioning and host networking configuration, please refer [OpenShift Container Platform documentation](https://docs.redhat.com/en/documentation/openshift_container_platform/4.19).
+
+## AI Computing and Networking Provisioning with OpenShift
+Provisioning AI computing and networking resources on a scalable OpenShift cluster while ensuring the manageability of the infrastructure and platforms presents significant challenges. To address this, the general Operator concept has been proposed and implemented. 
+
+Instead of relying on a single monolithic operator to handle everything, the operator best practice— “do one thing and do it well”—is applied. This industrial-leading approach significantly simplifies both Operator development and the AI resources provisioning process. 
+
+In the future, a Converged AI Operator will be used to simplify the usage of the general operators and provision AI features as a unified single-entry point through Customer Resource Definition (CRD). Users can select from a configurable, extensible portfolio of general operators tailored for specific AI features. For detail see [AI Accelerators & Network Provisioning](https://github.com/intel/intel-technology-enabling-for-openshift#ai-accelerators--network-provisioning).
+
+The RoCEv2-based L3 networking layer is configured and managed by the Intel Network Operator. Due to the built-in Ethernet ports, the Gaudi networking configuration is much more straightforward. It leverages LLDP (Link Layer Discovery Protocol) to acquire network configurations from connected switches, then configures the scale-out Ethernet ports with IP addresses and routes within the OpenShift pod. This enables the Collective Communication Library (HCCL/OneCCL)-based distributed parallel training algorithms in the container image (Intel AI SW Notebook Container) to run seamlessly.
+
+The IP networks of the switches must be carefully configured and avoid conflicting with the Host Networking.
+
 # Conclusion
