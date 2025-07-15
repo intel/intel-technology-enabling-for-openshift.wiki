@@ -39,27 +39,22 @@ Now let’s describe the scalable and production-grade enterprise training solut
 # Intel Enterprise AI foundation for OpenShift Post-training Solution
 This end2end solution - comprising **Infrastructure**, **Intel AI Computing and Networking Provisioning with OpenShift** and **Intel Distributed Training Software with OpenShift AI** – is demonstrated in the diagram below.
 
-![Intel Technology Enabling for OpenShift Architecture](https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/Intel-Enterprise-AI-Foundation-for-OpenShift-Training-Solution.png)
+![Intel Enterprise AI Foundation for OpenShift Training Solution](https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/Intel-Enterprise-AI-Foundation-for-OpenShift-Training-Solution.png)
 <div align="center">
   Fig 1. Intel Enterprise AI foundation for OpenShift Training Solution 
 </div>
 
 ## Infrastructure
 The solution features two independent networks:
-* **Host Networking** – OpenShift/Kubernetes Primary Network defined by [the Kubernetes network model](https://kubernetes.io/docs/concepts/services-> networking/#the-kubernetes-network-model) and managed by  [Container Network Interface](https://github.com/containernetworking/cni) (CNI) plugins (e.g., [OVN-Kubernetes used by OpenShift](https://docs.redhat.com/en/documentation/openshift_container_platform/4.8/html/networking/ovn-kubernetes-default-cni-network-provider)).
+* **Host Networking** – OpenShift/Kubernetes Primary Network defined by [the Kubernetes network model](https://kubernetes.io/docs/concepts/services-networking/#the-kubernetes-network-model) and managed by [Container Network Interface](https://github.com/containernetworking/cni)(CNI) plugins (e.g., [OVN-Kubernetes used by OpenShift](https://docs.redhat.com/en/documentation/openshift_container_platform/4.8/html/networking/ovn-kubernetes-default-cni-network-provider)). It is the traditional network used to connect the nodes to a datacenter fabric for management, orchestration and storage usage such as data ingestion, checkpointing, and logging. For the concise purpose, the host networking is not demonstrated on the diagram shown in fig. 1. Please reference for [details about OpenShift Host networking](https://docs.redhat.com/en/documentation/openshift_container_platform/4.19/html/networking/understanding-networking).   
 
- It is the traditional network used to connect the nodes to a datacenter fabric for management, orchestration and storage usage such as data ingestion, checkpointing, and logging.
+* **AI Networking** – Secondary Network Configured and managed by the network operator. It is the AI Computing fabric dedicated to AI computing based on the distributed inferencing and parallel training algorithms. The Gadi RoCE-v2 Networking is used for the AI networking 
 
- For the concise purpose, the host networking is not demonstrated on the diagram shown in fig 1. Please reference for [details about OpenShift Host networking](https://docs.redhat.com/en/documentation/openshift_container_platform/4.19/html/networking/understanding-networking).   
-
-* **AI Networking** – Secondary Network Configured and managed by the network operator.
-    It is the AI Computing fabric dedicated to AI computing based on the distributed inferencing and parallel training algorithms. The Gadi RoCE-v2 Networking are used for the AI networking 
-
-The solution utilizes RoCE-v2 (RDMA over Converged Ethernet version 2), which establishes connectivity over traditional UDP/IP networks at the transport (L3) and network layers. RoCE-v2 leverages standard Ethernet fabric and switches for the physical (L1) and data link (L2) layers. With RoCE-v2 natively embedded into the Gaudi processor, the infrastructure's networking solution is highly cost-efficient, reliable, low-latency, and easy to manage.
+RoCE-v2 establishes connectivity over traditional UDP/IP networks at the transport and network (L3) layers. Which leverages standard Ethernet fabric and switches for the physical (L1) and data link (L2) layers. With RoCE-v2 natively embedded into the Gaudi processor, the networking solution is highly cost-efficient, reliable, low-latency, and easy to manage.
 
 The training solution diagram showed in fig. 1 is inspired by [Accelerate model training on OpenShift AI with NVIDIA GPUDirect RDMA](https://developers.redhat.com/articles/2025/04/29/accelerate-model-training-openshift-ai-nvidia-gpudirect-rdma). Compared to RDMA scale out over Host NICs, Gaudi native built-in Ethernet ports simplify the solution by eliminating the dependency on third-party Ethernet NICs and reduces one hop to copy data between accelerators and ethernet NICs, which lowers latency and improves throughput.
 
-Note: While scale-out via host NIC is also supported, this solution focuses on scale-out using Gaudi’s built-in Ethernet ports.
+**Note:** While scale-out via host NIC is also supported, this solution focuses on scale-out using Gaudi’s built-in Ethernet ports.
 
 In addition, the built-in Ethernet ports simplify networking configuration compared to host NIC-based solutions, enabling the use of a lightweight networking operator for configuration.
 
@@ -67,9 +62,15 @@ Each Gaudi accelerator features 21 Ethernet ports for scale-up all-to-all connec
 
 For enterprise AI use cases, the leaf switches in each layer of the three-tier topology normally meet user requirements. For even larger clusters, spine nodes can be added to scale the system up to 512 nodes (4,096 Gaudi accelerators), accommodating diverse workload demands.
 
-A there-ply network configuration is demonstrated in below diagram fig. 2.   
- 
-Fig 2. Three-ply Gaudi RoCE-v2 Network Topology
+A there-ply network configuration is demonstrated in below diagram.   
+
+<div align="center">
+  <img src="https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/gaudinet_image.png" alt="Three-ply Gaudi RoCE-v2 Network Topology">
+</div>
+
+<div align="center">
+  Fig. 2 Three-ply Gaudi RoCE-v2 Network Topology
+</div> 
 
 Red Hat OpenShift Container Platform is a production-grade Kubernetes solution widely adopted by Cloud Service Providers (CSPs) and enterprise users. In this solution, high availability is typically achieved using three Intel Xeon CPU-based nodes as control plane nodes. For OpenShift provisioning and host networking configuration, please refer [OpenShift Container Platform documentation](https://docs.redhat.com/en/documentation/openshift_container_platform/4.19).
 # Conclusion
