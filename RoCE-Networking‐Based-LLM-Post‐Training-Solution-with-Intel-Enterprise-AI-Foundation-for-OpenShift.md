@@ -108,7 +108,7 @@ See diagrams below
 </div>
 
 <div align="center">
-  Fig. 3 Collective Performance on RoCE Networking testing
+  Fig. 3 Bisection Collective Communication Performance test on Gaudi RoCE-v2 Network
 </div> 
 
 * [Nodes Availability Testing tool](https://docs.habana.ai/en/latest/Management_and_Monitoring/Network_Configuration/Pick_Good_Nodes_in_Datacenter.html)
