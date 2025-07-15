@@ -100,9 +100,15 @@ In enterprise AI environments, the following tools must be integrated into the s
 * [Networking Performance testing tool](https://docs.habana.ai/en/latest/Management_and_Monitoring/Network_Configuration/Collectives_Performance.html) 
 * [Nodes Availability Testing tool](https://docs.habana.ai/en/latest/Management_and_Monitoring/Network_Configuration/Pick_Good_Nodes_in_Datacenter.html)
 * [Congestion testing tool](https://docs.habana.ai/en/latest/Management_and_Monitoring/Network_Configuration/Collectives_Performance.html) see the below diagrams
-![congestion test on single leaf switch.png](https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/congestion_test_single_leaf_switch.png)  
 
-![congestion test on leaf and spine switchs](https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/congestion_test_single_leaf_spine_switch.png) 
+<div align="center">
+  <img src="https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/congestion_test_single_leaf_switch.png" alt="congestion test on single leaf switch" width=400>
+<img src="https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/congestion_test_single_leaf_spine_switch.png" alt="congestion test on leaf and spine switchs" width=400>
+</div>
+
+<div align="center">
+  Fig. 4 Congestion Test on Gaudi RoCE-v2 Network
+</div> 
 
 ## Key post-training workloads
 The field of distributed parallel training in Enterprise AI is evolving rapidly. The following workloads require further research as part of an end-to-end solution:
