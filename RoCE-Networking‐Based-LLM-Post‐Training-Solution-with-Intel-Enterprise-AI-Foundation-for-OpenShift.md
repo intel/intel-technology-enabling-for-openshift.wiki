@@ -100,7 +100,10 @@ In enterprise AI environments, the following tools must be integrated into the s
 * [Networking Performance testing tool](https://docs.habana.ai/en/latest/Management_and_Monitoring/Network_Configuration/Collectives_Performance.html) 
 * [Nodes Availability Testing tool](https://docs.habana.ai/en/latest/Management_and_Monitoring/Network_Configuration/Pick_Good_Nodes_in_Datacenter.html)
 * [Congestion testing tool](https://docs.habana.ai/en/latest/Management_and_Monitoring/Network_Configuration/Collectives_Performance.html) see the below diagrams
-  
+![Intel Enterprise AI Foundation for OpenShift Training Solution](https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/congestion_test_single_leaf_switch.png)  
+
+![Intel Enterprise AI Foundation for OpenShift Training Solution](https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/congestion_test_single_leaf_spine_switch.png) 
+
 ## Key post-training workloads
 The field of distributed parallel training in Enterprise AI is evolving rapidly. The following workloads require further research as part of an end-to-end solution:
 
