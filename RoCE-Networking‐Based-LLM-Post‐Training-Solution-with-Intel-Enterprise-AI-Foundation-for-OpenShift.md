@@ -65,7 +65,7 @@ For enterprise AI use cases, the leaf switches in each layer of the three-tier t
 A there-ply network configuration is demonstrated in below diagram.   
 
 <div align="center">
-  <img src="https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/gaudinet_image.png" alt="Three-ply Gaudi RoCE-v2 Network Topology">
+  <img src="https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/gaudinet_image.png" alt="Three-ply Gaudi RoCE-v2 Network Topology" width=400>
 </div>
 
 <div align="center">
@@ -93,5 +93,25 @@ Gaudi software suite is rapidly evolving, with support for [**Fully Sharded Data
 Above Distributed Training portfolio is packed with the [**Graph Compiler and Runtime**](https://docs.habana.ai/en/latest/Gaudi_Overview/Intel_Gaudi_Software_Suite.html#graph-compiler-and-runtime) and optimized kernel libraries into [**Intel AI SW container Notebook container image**](https://github.com/intel/ai-containers/blob/main/enterprise/redhat/openshift-ai/gaudi/README.md#gaudi-notebook-containers) seamlessly integrated into OpenShift AI by [**Intel Gaudi AI SW Tools Operator**](https://catalog.redhat.com/software/containers/intel/gaudi-ai-sw-tools-operator/66e0a9fea833901410ee2ff9)
 
 For details on fine-tuning Large Language Models (LLMs) using this solution, refer to the guide: [**Fine-tune LLMs with Kubeflow Trainer on OpenShift AI**](https://developers.redhat.com/articles/2025/04/22/fine-tune-llms-kubeflow-trainer-openshift-ai).
+
+# Future work
+## Cluster and Network manageability 
+In enterprise AI environments, the following tools must be integrated into the solution to help users triage and diagnose networking and cluster issues. These tools are based on NCCL and run on the Gaudi RoCE-v2 network:
+* [Networking Performance testing tool](https://docs.habana.ai/en/latest/Management_and_Monitoring/Network_Configuration/Collectives_Performance.html) 
+* [Nodes Availability Testing tool](https://docs.habana.ai/en/latest/Management_and_Monitoring/Network_Configuration/Pick_Good_Nodes_in_Datacenter.html)
+* [Congestion testing tool](https://docs.habana.ai/en/latest/Management_and_Monitoring/Network_Configuration/Collectives_Performance.html) see the below diagrams
+  
+## Key post-training workloads
+The field of distributed parallel training in Enterprise AI is evolving rapidly. The following workloads require further research as part of an end-to-end solution:
+
+**1.Mixture of Experts (MoE)**
+* With MoE being adopted in Llama 4.0, it has become the dominant architecture for Transformer models.
+* Our plan includes leveraging MoE techniques to build domain-specific, cost-efficient small models tailored for Enterprise AI applications.
+
+**2.Reinforcement Learning (RL)**
+* OpenAI has demonstrated that RL is a critical step in enhancing reasoning performance for large language models (LLMs).
+* GRPO-based Machine Learning (ML), validated by DeepSeek, shows that RL can be executed with reduced compute and networking resources.
+* This makes RL feasible for Enterprise AI adoption.
+* R&D efforts are underway to develop a post-training solution supporting this cost-effective RL algorithm.
 
 # Conclusion
