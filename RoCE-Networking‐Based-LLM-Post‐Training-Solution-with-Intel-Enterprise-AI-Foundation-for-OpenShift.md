@@ -97,13 +97,26 @@ For details on fine-tuning Large Language Models (LLMs) using this solution, ref
 # Future work
 ## Cluster and Network manageability 
 In enterprise AI environments, the following tools must be integrated into the solution to help users triage and diagnose networking and cluster issues. These tools are based on NCCL and run on the Gaudi RoCE-v2 network:
-* [Networking Performance testing tool](https://docs.habana.ai/en/latest/Management_and_Monitoring/Network_Configuration/Collectives_Performance.html) 
+* [Collective Performance on RoCE Networking testing tool](https://docs.habana.ai/en/latest/Management_and_Monitoring/Network_Configuration/Collectives_Performance.html)
+See diagrams below
+
+<div align="center">
+  <img src="https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/bisection_bandwidth_testing_on_leaf_switch.png" alt="bisection bandwidth testing on leaf switch" width=300>
+  <img src="https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/bisection_bandwidth_testing_on_leaf_spine_switchs.png" alt="bisection bandwidth testing on leaf and spine switches" width=300>
+  <img src="https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/bisection_bandwidth_testing_all_nodes_leaf_spine_switchs.png" alt="bisection bandwidth testing on all the nodes with leaf and spine switches" width=300>
+  <img src="https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/bisection_bandwidth_testing_all_Gaudis_leaf_spine_switchs.png" alt="bisection bandwidth testing on all the Gaudis with leaf and spine switches" width=300>
+</div>
+
+<div align="center">
+  Fig. 3 Collective Performance on RoCE Networking testing
+</div> 
+
 * [Nodes Availability Testing tool](https://docs.habana.ai/en/latest/Management_and_Monitoring/Network_Configuration/Pick_Good_Nodes_in_Datacenter.html)
 * [Congestion testing tool](https://docs.habana.ai/en/latest/Management_and_Monitoring/Network_Configuration/Collectives_Performance.html) see the below diagrams
 
 <div align="center">
-  <img src="https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/congestion_test_single_leaf_switch.png" alt="congestion test on single leaf switch" width=400>
-<img src="https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/congestion_test_single_leaf_spine_switch.png" alt="congestion test on leaf and spine switchs" width=400>
+  <img src="https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/congestion_test_single_leaf_switch.png" alt="congestion test on single leaf switch" width=350>
+  <img src="https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/congestion_test_single_leaf_spine_switch.png" alt="congestion test on leaf and spine switches" width=350>
 </div>
 
 <div align="center">
