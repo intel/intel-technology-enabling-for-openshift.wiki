@@ -1,7 +1,7 @@
 # Introduction
 [OpenAI’s GPT-3](https://openai.com/index/gpt-3-apps/) marked the dawn of a new era, proving that AI could profoundly transform human life. Built on the Transformer architecture introduced in the seminal paper, ['Attention Is All You Need](https://arxiv.org/abs/1706.03762),' GPT-3 demonstrated the unprecedented potential of [scaling laws](https://arxiv.org/abs/2001.08361) and illuminated the path for generative AI (GenAI) and artificial general intelligence (AGI). 
 
-This field is still rapidly evolving, with research papers emerging almost weekly introducing innovative approaches like [Mixture of Experts (MoE)](https://arxiv.org/abs/2006.16668), [GRPO-based Machine Learning (ML)](https://arxiv.org/abs/2305.19318) and [Multi-head Latent Attention (MLA)](https://arxiv.org/abs/2402.05044) etc. Industry adoption follows swiftly, as seen in the proliferation of both open-source models (e.g., [LLaMA 4](https://ai.meta.com/blog/llama-4-multimodal-intelligence/),  [DeepSeek-R1](https://api-docs.deepseek.com/updates),  [Qwen3](https://qwenlm.github.io/blog/qwen3/)) and proprietary systems (e.g., [GPT-4.1](https://openai.com/index/gpt-4-1/), [Gemini 2.5](https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/), [Grok-3](https://x.ai/news/grok-3), [Claude 4](https://www.anthropic.com/news/claude-4))
+This field is still rapidly evolving, with research papers emerging almost weekly introducing innovative approaches like [Mixture of Experts (MoE)](https://arxiv.org/abs/2006.16668), [GRPO-based Machine Learning (ML)](https://arxiv.org/abs/2305.19318) and [Multi-head Latent Attention (MLA)](https://arxiv.org/abs/2402.05044) etc. Industry adoption follows swiftly, as seen in the proliferation of both open-source models (e.g., [Llama 4](https://ai.meta.com/blog/llama-4-multimodal-intelligence/),  [DeepSeek-R1](https://api-docs.deepseek.com/updates),  [Qwen3](https://qwenlm.github.io/blog/qwen3/)) and proprietary systems (e.g., [GPT-4.1](https://openai.com/index/gpt-4-1/), [Gemini 2.5](https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/), [Grok-3](https://x.ai/news/grok-3), [Claude 4](https://www.anthropic.com/news/claude-4))
 
 However, pre-training these models on homogenized public Internet data with the massive computing resources hit a performance bottleneck, causing them to exhibit strikingly similar behaviors and limiting further breakthroughs. See [Will LLMs Scaling Hit the Wall](https://arxiv.org/html/2503.08223v1)
 
@@ -22,7 +22,7 @@ The major AI network technologies include **RoCE (RDMA over Converged Ethernet)*
 
 RoCE leverages existing Ethernet fabric and switches as the physical layer, with RoCEv2 building connectivity over traditional UDP/IP (network and transport layers). This cost-effective, reliable solution is very suitable for the post-training for Enterprise AI Area.
 
-Besides, [**Meta is using RoCE to train the LLaMA models**](https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale/).
+Besides, [**Meta is using RoCE to train the Llama models**](https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale/).
 
 # Intel AI Technologies for Distributed Training
 Intel delivers a full suite of cost-effective, scalable and high-performance computing, networking, and memory solutions optimized for distributed parallel training in enterprise AI environments.
@@ -114,14 +114,10 @@ In enterprise AI environments, the following tools must be integrated into the s
 The field of distributed parallel training in Enterprise AI is evolving rapidly. The following workloads require further research as part of an end-to-end solution:
 
 **1.Mixture of Experts (MoE)**
-* With MoE being adopted in Llama 4.0, it has become the dominant architecture for Transformer models.
-* Our plan includes leveraging MoE techniques to build domain-specific, cost-efficient small models tailored for Enterprise AI applications.
+With **MoE** being adopted in Llama 4.0, it has become the dominant architecture for Transformer models.Our plan includes leveraging MoE techniques to build domain-specific, cost-efficient small models tailored for Enterprise AI applications.
 
 **2.Reinforcement Learning (RL)**
-* OpenAI has demonstrated that RL is a critical step in enhancing reasoning performance for large language models (LLMs).
-* GRPO-based Machine Learning (ML), validated by DeepSeek, shows that RL can be executed with reduced compute and networking resources.
-* This makes RL feasible for Enterprise AI adoption.
-* R&D efforts are underway to develop a post-training solution supporting this cost-effective RL algorithm.
+OpenAI has demonstrated that RL is a critical step in enhancing reasoning performance for large language models (LLMs) see [**Training language models to follow instructions with human feedback**]( https://arxiv.org/abs/2203.02155). GRPO-based Machine Learning (ML), validated by DeepSeek at [**DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models**](https://arxiv.org/pdf/2402.03300.pdf), shows that RL can be executed with reduced compute and networking resources. This makes RL feasible for Enterprise AI adoption. R&D efforts are underway to develop a post-training solution supporting this cost-effective RL algorithm.
 
 # Conclusion
 The RoCE Networking-Based LLM Post-Training Solution with Intel Enterprise AI Foundation for OpenShift delivers a end-to-end solution for large language model (LLM) post-training workloads for enterprise AI area. By harnessing Intel's advanced hardware, such as Gaudi accelerators, and the built-in RoCE, it provides a cost-efficient, scalable and high-performance solution.
