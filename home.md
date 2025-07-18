@@ -1,1 +1,1 @@
-# Welcome intel-technology-enabling-for-openshift wiki page for Intel Enterprise AI enabling with OpenShift
+# Welcome to Intel Enterprise AI enabling with OpenShift
