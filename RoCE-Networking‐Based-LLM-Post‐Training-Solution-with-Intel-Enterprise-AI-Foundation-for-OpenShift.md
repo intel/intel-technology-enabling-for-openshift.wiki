@@ -6,7 +6,7 @@
 </div> 
 
 ***
- 
+
 # Introduction
 [OpenAI’s GPT-3](https://openai.com/index/gpt-3-apps/) marked the dawn of a new era, proving that AI could profoundly transform human life. Built on the Transformer architecture introduced in the seminal paper, ['Attention Is All You Need](https://arxiv.org/abs/1706.03762),' GPT-3 demonstrated the unprecedented potential of [scaling laws](https://arxiv.org/abs/2001.08361) and illuminated the path for generative AI (GenAI) and artificial general intelligence (AGI). 
 
