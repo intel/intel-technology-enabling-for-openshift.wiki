@@ -1,1 +1,1 @@
-# Welcome to Intel Enterprise AI enabling with OpenShift
+# Welcome to Intel Enterprise AI enabling for OpenShift
