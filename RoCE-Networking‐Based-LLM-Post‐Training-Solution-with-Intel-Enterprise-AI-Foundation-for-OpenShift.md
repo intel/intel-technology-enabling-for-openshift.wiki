@@ -25,7 +25,7 @@ As training clusters rapidly scale up to accommodate growing model sizes, variou
 
 Nowadays, these distributed training technologies are widely used not only for pre-training but also for post-training tasks, such as [**fine-tuning models on specialized data and reinforcement learning (RL) to enhance reasoning performance**](https://arxiv.org/abs/2203.02155).
 
-All of these algorithms rely on [**collective communication algorithms**](https://docs.habana.ai/en/latest/API_Reference_Guides/HCCL_APIs/Overview.html), which are supported by the underlying AI network. Thus, a reliable, low-latency, and high-throughput network—scaling both intra-node (scale-up) and inter-node (scale-out)—is critical for the overall post-training process.
+All of these algorithms rely on [**collective communication algorithms**](https://docs.habana.ai/en/latest/API_Reference_Guides/HCCL_APIs/Overview.html), which are supported by the underlying AI network. Thus, a reliable, low-latency, and high-throughput network—scaling both intra-node (scale-up) and inter-node (scale-out)—is critical for the overall post-training process. see [Demystifying NCCL](https://arxiv.org/abs/2507.04786) 
 
 The major AI network technologies include **RoCE (RDMA over Converged Ethernet)** and InfiniBand.
 
