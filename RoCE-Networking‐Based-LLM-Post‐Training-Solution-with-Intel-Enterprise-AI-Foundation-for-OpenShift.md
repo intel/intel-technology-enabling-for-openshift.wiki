@@ -103,7 +103,7 @@ Above Distributed Training portfolio is packed with the [**Graph Compiler and Ru
 
 For details on fine-tuning Large Language Models (LLMs) using this solution, refer to the guide: [**Fine-tune LLMs with Kubeflow Trainer on OpenShift AI**](https://developers.redhat.com/articles/2025/04/22/fine-tune-llms-kubeflow-trainer-openshift-ai).
 
-# Future work
+# Work ongoing
 ## Cluster and Network manageability for performance and availability  
 In enterprise AI environments, the following tools must be integrated into the solution to help users triage and diagnose networking and cluster issues. These tools are based on NCCL and run on the Gaudi RoCE-v2 network:
 * [Collective Performance on RoCE Networking testing tool](https://docs.habana.ai/en/latest/Management_and_Monitoring/Network_Configuration/Collectives_Performance.html)
