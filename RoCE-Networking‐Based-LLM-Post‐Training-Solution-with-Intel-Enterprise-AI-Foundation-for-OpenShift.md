@@ -104,7 +104,7 @@ Above Distributed Training portfolio is packed with the [**Graph Compiler and Ru
 For details on fine-tuning Large Language Models (LLMs) using this solution, refer to the guide: [**Fine-tune LLMs with Kubeflow Trainer on OpenShift AI**](https://developers.redhat.com/articles/2025/04/22/fine-tune-llms-kubeflow-trainer-openshift-ai).
 
 # Future work
-## Cluster and Network manageability 
+## Cluster and Network manageability for performance and availability  
 In enterprise AI environments, the following tools must be integrated into the solution to help users triage and diagnose networking and cluster issues. These tools are based on NCCL and run on the Gaudi RoCE-v2 network:
 * [Collective Performance on RoCE Networking testing tool](https://docs.habana.ai/en/latest/Management_and_Monitoring/Network_Configuration/Collectives_Performance.html)
 See diagrams below
@@ -131,6 +131,14 @@ See diagrams below
 <div align="center">
   Fig. 4 Congestion Test on Gaudi RoCE-v2 Network
 </div> 
+
+## HCCL tuning and optimizing
+To promote the network performance, a lot of research work has been done, all of our research points to HCCL optimization and tuning. Below works are summarized.
+* The HCCL testing & optimizing to the three-ply topology is in plan
+* The HCCL CTS mechanism to avoid Congestion
+* The HCCL loader balance enhancement  with QP for E-ECMP
+* the other optimizations and tuning like the multi-channels and multi-slots mechanism for computation and communication overlapping
+* The other optimizations like the level switch optimization   
 
 ## Key post-training workloads
 The field of distributed parallel training in Enterprise AI is evolving rapidly. The following workloads require further research as part of an end-to-end solution:
