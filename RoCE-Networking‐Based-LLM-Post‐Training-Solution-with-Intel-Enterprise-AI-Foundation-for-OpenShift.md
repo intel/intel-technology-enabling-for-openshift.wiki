@@ -105,7 +105,7 @@ For details on fine-tuning Large Language Models (LLMs) using this solution, ref
 
 # Work ongoing
 ## Cluster and Network manageability for performance and availability  
-In enterprise AI environments, the following tools must be integrated into the solution to help users triage and diagnose networking and cluster issues. These tools are based on NCCL and run on the Gaudi RoCE-v2 network:
+In enterprise AI environments, the following tools must be integrated into the solution to help users triage and diagnose networking and cluster issues. These tools are based on HCCL and run on the Gaudi RoCE-v2 network:
 * [Collective Performance on RoCE Networking testing tool](https://docs.habana.ai/en/latest/Management_and_Monitoring/Network_Configuration/Collectives_Performance.html)
 See diagrams below
 
