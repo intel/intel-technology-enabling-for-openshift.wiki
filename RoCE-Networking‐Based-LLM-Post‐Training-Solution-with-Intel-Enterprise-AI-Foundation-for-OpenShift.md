@@ -95,7 +95,7 @@ The RoCEv2-based L3 networking layer is configured and managed by the Intel Netw
 The IP networks of the switches must be carefully configured and avoid conflicting with the Host Networking.
 
 ## Intel Distributed Training Software with OpenShift AI
-The [**Habana Collective Communications Library (HCCL)**](https://docs.habana.ai/en/latest/API_Reference_Guides/HCCL_APIs/index.html) is Gaudi emulation layer of the **NVIDIA Collective Communication Library (NCCL)** and is included in [**Intel® Gaudi® software software suite**](https://docs.habana.ai/en/latest/Gaudi_Overview/Intel_Gaudi_Software_Suite.html).
+The [**Habana Collective Communications Library (HCCL)**](https://docs.habana.ai/en/latest/API_Reference_Guides/HCCL_APIs/index.html) is Gaudi emulation layer of the **NVIDIA Collective Communication Library (NCCL)** and is included in [**Intel® Gaudi® software suite**](https://docs.habana.ai/en/latest/Gaudi_Overview/Intel_Gaudi_Software_Suite.html).
 
 Gaudi software suite is rapidly evolving, with support for [**Fully Sharded Data Parallel (FSDP)**](https://docs.habana.ai/en/latest/PyTorch/PyTorch_FSDP/Pytorch_FSDP.html#using-fully-sharded-data-parallel-fsdp-with-intel-gaudi),  [**Gaudi DeepSpeed support**](https://docs.habana.ai/en/latest/PyTorch/DeepSpeed/Getting_Started_with_DeepSpeed/Getting_Started_with_DeepSpeed.html#getting-started-with-deepspeed) alongside HCCL for the Distributed Parallelism Training with PyTorch and [**hugging face Transformer**](https://huggingface.co/docs/transformers/en/index). 
 
