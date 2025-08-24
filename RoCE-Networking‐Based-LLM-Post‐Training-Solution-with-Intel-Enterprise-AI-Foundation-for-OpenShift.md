@@ -59,7 +59,7 @@ The solution features two independent networks:
 
 * **AI Networking** – Secondary Network Configured and managed by the network operator. It is the AI Computing fabric dedicated to AI computing based on the distributed inferencing and parallel training algorithms. The Gadi RoCE-v2 Networking is used for the AI networking 
 
-RoCE-v2 establishes connectivity over traditional UDP/IP networks at the transport and network (L3) layers. Which leverages standard Ethernet fabric and switches for the physical (L1) and data link (L2) layers. With RoCE-v2 natively embedded into the Gaudi processor, the networking solution is highly cost-efficient, reliable, low-latency, and easy to manage.
+RoCE-v2 establishes connectivity over traditional UDP/IP networks at the network (L3) layers. Which leverages standard Ethernet fabric and switches for the physical (L1) and data link (L2) layers. With RoCE-v2 natively embedded into the Gaudi processor, the networking solution is highly cost-efficient, reliable, low-latency, and easy to manage.
 
 The training solution diagram showed in fig. 1 is inspired by [Accelerate model training on OpenShift AI with NVIDIA GPUDirect RDMA](https://developers.redhat.com/articles/2025/04/29/accelerate-model-training-openshift-ai-nvidia-gpudirect-rdma). Compared to RDMA scale out over Host NICs, Gaudi native built-in Ethernet ports simplify the solution by eliminating the dependency on third-party Ethernet NICs and reduces one hop to copy data between accelerators and ethernet NICs, which lowers latency and improves throughput.
 
