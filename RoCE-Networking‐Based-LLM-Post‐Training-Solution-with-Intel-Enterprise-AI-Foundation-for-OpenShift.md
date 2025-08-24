@@ -121,7 +121,7 @@ See diagrams below
 </div> 
 
 * [Nodes Availability Testing tool](https://docs.habana.ai/en/latest/Management_and_Monitoring/Network_Configuration/Pick_Good_Nodes_in_Datacenter.html)
-* [Congestion testing tool](https://docs.habana.ai/en/latest/Management_and_Monitoring/Network_Configuration/Collectives_Performance.html) see the below diagrams
+* [Congestion testing tool](https://docs.habana.ai/en/latest/Management_and_Monitoring/Network_Configuration/Congestion_Test.html) see the below diagrams
 
 <div align="center">
   <img src="https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/congestion_test_single_leaf_switch.png" alt="congestion test on single leaf switch" width=350>
