@@ -71,7 +71,7 @@ Each Gaudi accelerator features 21 Ethernet ports for scale-up all-to-all connec
 
 For enterprise AI use cases, the leaf switches in each layer of the three-tier topology normally meet user requirements. For even larger clusters, spine nodes can be added to scale the system up to 512 nodes (4,096 Gaudi accelerators), accommodating diverse workload demands.
 
-A there-ply network configuration is demonstrated in below diagram.   
+A there-PLY network configuration is demonstrated in below diagram.   
 
 <div align="center">
   <img src="https://github.com/intel/intel-technology-enabling-for-openshift/blob/main/docs/images/gaudinet_image.png" alt="Three-ply Gaudi RoCE-v2 Network Topology" width=400>
@@ -93,6 +93,15 @@ In the future, a Converged AI Operator will be used to simplify the usage of the
 The RoCEv2-based L3 networking layer is configured and managed by the Intel Network Operator. Due to the built-in Ethernet ports, the Gaudi networking configuration is much more straightforward. It leverages LLDP (Link Layer Discovery Protocol) to acquire network configurations from connected switches, then configures the scale-out Ethernet ports with IP addresses and routes within the OpenShift pod. This enables the Collective Communication Library (HCCL/OneCCL)-based distributed parallel training algorithms in the container image (Intel AI SW Notebook Container) to run seamlessly.
 
 The IP networks of the switches must be carefully configured and avoid conflicting with the Host Networking.
+
+## Intel Gaudi AI Networking Software Stack
+<div align="center">
+  <img src="https://github.com/uMartinXu/intel-technology-enabling-for-openshift/blob/main/docs/images/AI%20Networking%20Stack.bmp" width=1024>
+</div>
+
+<div align="center">
+  Fig. 3 Intel Gaudi AI Networking Software Stack
+</div> 
 
 ## Intel Distributed Training Software with OpenShift AI
 The [**Habana Collective Communications Library (HCCL)**](https://docs.habana.ai/en/latest/API_Reference_Guides/HCCL_APIs/index.html) is Gaudi emulation layer of the **NVIDIA Collective Communication Library (NCCL)** and is included in [**Intel® Gaudi® software suite**](https://docs.habana.ai/en/latest/Gaudi_Overview/Intel_Gaudi_Software_Suite.html).
