@@ -1,5 +1,3 @@
-# Understanding the Tuning of NCCL
-
 ## Abstract 
 
 The blog post *"Understanding NCCL Tuning to Accelerate GPU-to-GPU
