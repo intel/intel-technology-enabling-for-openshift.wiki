@@ -1,5 +1,3 @@
-# **Understanding Transformer Architecture and Parallel Computing for Collective Communication in AI Networks** 
-
 ## Introduction
 
 Unlike traditional TCP/IP networks designed for the World Wide Web or
