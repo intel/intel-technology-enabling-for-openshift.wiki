@@ -8,16 +8,16 @@ Gaudi® AI architecture, specifically addressing scale-up and scale-out
 networking requirements for Transformer-based Large Language Models
 (LLMs).
 
-With the deep understanding of Transformer Architecture and Parallel
-Computing for Collective Communication in AI Networks as well as the
+With the deep understanding of the Transformer Architecture and Parallel
+Computing for Collective Communication in AI Networks, as well as the
 unique "3-ply" networking topology facilitated by Gaudi’s integrated
-RoCE engines. We provide an in-depth examination of the Habana
-Collective Communications Library (HCCL) centric full stack software to
+RoCE engines, this paper provides an in-depth examination of the Habana
+Collective Communications Library (HCCL) centric full-stack software to
 enable the AI network, detailing the software-hardware co-design
 necessary to maximize throughput and mitigate latency. By comparing
-Gaudi’s architecture with industry standards such as NVIDIA’s NCCL and
+Gaudí’s architecture with industry standards such as NVIDIA’s NCCL and
 Meta’s Grand Teton, this paper highlights the performance benefits and
-trade-offs inherent in Gaudi’s innovative built-in networking design.
+trade-offs inherent in Gaudí’s innovative built-in networking design.
 Ultimately, this paper serves as a comprehensive reference for partners
 and developers to evaluate, deploy, and optimize high-performance AI
 networking on the Intel Enterprise AI platform.
