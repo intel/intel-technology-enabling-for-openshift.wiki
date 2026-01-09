@@ -169,7 +169,7 @@ please reference <sup>\[3\]</sup>
   <p><b>5D Parallelism and Collective Communication</b></p>
 </div>
 
-Inference Considerations and Parallelism**  **
+**Inference Considerations and Parallelism**
 Parallel computing and collective communication protocols play a pivotal
 role in LLM inference. Tensor Parallelism (TP), utilizing ReduceScatter
 (RS) and AllGather (AG) primitives, has become a standard in widespread
