@@ -1,6 +1,6 @@
 ## Abstract
 
-The Intel Enterprise AI Foundation for OpenShift integrates and
+The [Intel® Enterprise AI Foundation for OpenShift*](https://github.com/uMartinXu/intel-technology-enabling-for-openshift#overview)<sup>\[1\]</sup> integrates and
 optimizes a production-ready AI software stack for Intel’s distributed
 AI compute and networking solutions. This paper explores the
 implementation of RDMA over Converged Ethernet (RoCE) within the Intel®
@@ -8,14 +8,14 @@ Gaudi® AI architecture, specifically addressing scale-up and scale-out
 networking requirements for Transformer-based Large Language Models
 (LLMs).
 
-With the deep understanding of the Transformer Architecture and Parallel
-Computing for Collective Communication in AI Networks, as well as the
+With the deep understanding of the **Transformer** Architecture and **Parallel
+Computing** for **Collective Communication** in AI Networks, as well as the
 unique "3-ply" networking topology facilitated by Gaudi’s integrated
-RoCE engines, this paper provides an in-depth examination of the Habana
-Collective Communications Library (HCCL) centric full-stack software to
+RoCE engines, this paper provides an in-depth examination of the **Habana
+Collective Communications Library (HCCL)** centric full-stack software to
 enable the AI network, detailing the software-hardware co-design
 necessary to maximize throughput and mitigate latency. By comparing
-Gaudí’s architecture with industry standards such as NVIDIA’s NCCL and
+Gaudí’s architecture with industry standards such as **NVIDIA’s NCCL** and
 Meta’s Grand Teton, this paper highlights the performance benefits and
 trade-offs inherent in Gaudí’s innovative built-in networking design.
 Ultimately, this paper serves as a comprehensive reference for partners
@@ -45,7 +45,7 @@ analyze the LLM data stream through three primary dimensions:
 
 - **(h) Hidden Dimension / Model Dimension (**$`d_{model}`$**):** The
   size of the vector representation for each token. In the original
-  "Attention Is All You Need" \[1\] paper, $`d_{model}`$ is 512; in
+  "Attention Is All You Need" <sup>\[2\]</sup> paper, $`d_{model}`$ is 512; in
   GPT-3 175B, $`d_{model}`$ is 12,288 (12K). $`d_{embed}`$ is typically
   the same value as $`d_{model}`$ during the embedding stage.
 
@@ -55,7 +55,7 @@ analyze the LLM data stream through three primary dimensions:
 - **(b) Batch Dimension:** The number of sequences processed in parallel
   (e.g., 32 sequences)
 
-While "Attention Is All You Need" <sup>\[1\]</sup> introduced the
+While "Attention Is All You Need" <sup>\[2\]</sup> introduced the
 original encoder-decoder Transformer architecture, modern LLMs almost
 exclusively use a **decoder-only** architecture. We can use the GPT-3
 175B model parameter breakdown\[\] to understand this architecture. For
@@ -71,7 +71,7 @@ training.
 
 To coordinate GPUs for LLM training, the Hugging Face community
 summarized three main challenges in *The Ultra-Scale Playbook: Training
-LLMs on GPU Clusters* \[2\]:
+LLMs on GPU Clusters* <sup>\[3\]</sup>:
 
 1.  **Memory Usage:** Ensuring that the training or inference steps fit
     within the available GPU memory.
@@ -98,8 +98,7 @@ architectures, parallel computing, and CCLs is scattered across
 disparate research papers, technical blogs, and hardware
 specifications—many of which are highly academic. To help engineers
 grasp this knowledge for **Enterprise AI Networking**, we have developed
-the paper "Understanding Transformer Architecture and Parallel Computing
-for Collective Communication in AI Networks" \[3\]. This paper
+the paper "[Understanding Transformer Architecture and Parallel Computing for Collective Communication in AI Network](https://github.com/intel/intel-technology-enabling-for-openshift/wiki/Understanding-Transformer-Architecture-and-Parallel-Computing-for-Collective-Communication-in-AI-Networks)" <sup>\[4\]</sup>. This paper
 establishes a foundation by clarifying LLM data stream concepts that are
 often inconsistently defined in the industry. Using GPT-3 as a primary
 example, we introduce the decoder-only architecture, followed by an
@@ -111,7 +110,7 @@ these fields is essential; this paper serves as your entry point.
 
 ## 5D Parallelism and Collective Communication
 
-The diagram below from <sup>\[2\]</sup> effectively illustrates the five
+The diagram below from <sup>\[3\]</sup> effectively illustrates the five
 parallelism algorithms utilized in modern LLM workloads and their
 corresponding Collective Communication primitives. This helps us deeply
 understand how Collective Communication and Parallel Computing work
@@ -602,6 +601,7 @@ To Be Added
 
 ## Reference
 
+[Intel® Enterprise AI Foundation for OpenShift*](https://github.com/uMartinXu/intel-technology-enabling-for-openshift#overview)
 1.  [Attention is all you need](https://arxiv.org/abs/1706.03762)
 
 2.  [The Ultra-Scale Playbook: Training LLMs on GPU
