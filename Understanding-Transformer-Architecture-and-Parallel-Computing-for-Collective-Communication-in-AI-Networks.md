@@ -164,7 +164,91 @@ Activation(x) = \ GELU(x)\ or RELU(x)
     making it ideal for sequential data like text. It will not introduce
     extra weights. We will introduce it in Sequence Parallelism (SP)
 
-Parallel Computing and Collective Communication.
+## Challenges for LLM Training and Inferencing workloads
+The two LLM usage scenarios are Training and Inferencing. Both scenarios
+are heavily dependent on the Model Parallel Computing on GPUs
+(Accelerators) and Collective Communication to sync the parallel
+computing result among these GPUs
+
+To make the following introduction easy, we will use GPU in this paper.
+Only talking about the specific Accelerators like Intel Gaudi, or Google
+TPU, we will use Accelerator.
+
+To Train a modern LLM, Thousands of GPUs will be used. The Parallel
+Computing supported by the Communications technology called Collective
+Communications must be used with the underneath High speed and low
+latency Networking. we call it as the **AI network**. Although, many of
+the AI network technologies derives from the traditional TCP/IP and
+ethernet based networking for Internet and Data Center, AI network is
+quite different at many aspects. Which mainly focus on the LLM Training
+and inference usage based on Transformer architecture. Normally the
+traditional network needs to cooperate with the AI networking for GPU
+out of band communication and orchestration and handle the traditional
+Internet and data center data communication. In the paper we call this
+traditional network as **Host networking**. To **design, implement,
+optimize, tunning and maintain** an AI infrastructure composed of GPUs,
+CPUs, the high-speed AI network, Host network, and Storage system, as
+well as the related system software stack, we must fully understand the
+Parallel Computing & Collective Communication Technologies.
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Transformer_Model_Training_Process.png" 
+       width="600" 
+       alt="Transformer Model Training Process" />
+  <p><b>Transformer Model Training Process</b></p>
+</div>
+
+For the training scenario, normally includes below 3 steps
+
+1.  **Forward Pass**: passes inputs through the model to yield the
+    outputs
+
+2.  **Backward Pass**: compute the gradients
+
+3.  **Optimization Pass**: update the parameters with the gradients
+
+Obviously, the Inference is the first step of the training process
+
+To have an intuition feeling, lets continue to use the above GPT-3- 17B
+as an example to explain the training process.
+
+The weight number is 17B we represent it as $`\Psi`$ /psaɪ/ and we use
+half precision; i.e., BF16/FP16, in training scenario the memory
+breakdown is
+
+- the **original Model weights** occupy **2** $`\mathbf{\Psi}`$ **= 34
+  GB memory**
+
+- The **gradient size** is also **2** $`\mathbf{\Psi}`$ **= 34 GB
+  memory**.
+
+- Using Adam optimization algorithm with FP32 Master Weights, FP32
+  Momentum, FP32 Variance, the **optimization states** size is 12
+  $`\mathbf{\Psi}`$ **= 204 GB memory.**
+
+- **Activations size (Forward Pass) depends on the d<sub>model,</sub>
+  Sequence** Size, and Batch Size, and the up projection will expend the
+  Token. Roughly, Without checkpointing **340-680 GB memory** needed
+
+So with above real GPT-3 example, it is impossible to use single GPU to
+handle the training and inference usage.
+
+1.  **Memory usage:** Make sure the training or inference step fit in
+    memory
+
+2.  **Compute efficiency:** Reduce time on data transfers
+    synchronization and other GPUs working synchronization.
+
+3.  **Communication overhead:** Minimize the communication overhead by
+    proper design, implement and optimize the Collective Communication
+    algorithm, AI network topology and make it work seamlessly and high
+    efficiently with the proper Parallel Computing Algorithm. This is
+    the main purpose of this paper.
+
+Now it is the time to introduce the Parallel Computing and Collective
+Communication.
+
+## Parallel Computing and Collective Communication.
 
 The Parallel Computing and the Collective Communication are the key
 technologies helping us coordinate thousands of GPU to resolve above
