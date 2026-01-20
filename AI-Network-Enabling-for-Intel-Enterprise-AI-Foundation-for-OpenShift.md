@@ -457,7 +457,7 @@ with the discrete NIC solution.
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/grand_teton_platform.png" 
-       width="700" 
+       width="600" 
        alt="Grand Teton Platform Diagram" />
   <p><b>Grand Teton Platform</b></p>
 </div>
@@ -466,30 +466,12 @@ with the discrete NIC solution.
 
 To achieve the best performance, we have applied the seamless software-hardware optimization strategy. The full-stack software is specifically optimized for the hardware with reference to the mainstream networking hardware and software solutions as mentioned above.  
 
-Guadi AI Platform with Built in RoCE v2 Network
-
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Guadi_AI_Platform_with_Built_in_RoCE_v2_Network.png" width="90%" alt="Intel Gaudi AI Platform with Built-in RoCE v2 Network" />
-      <br />
-      <b>Intel Gaudi AI Platform with Built-in RoCE v2</b>
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Intel_Gaudi_AI_Networking_Software_Stack.png" width="90%" alt="Intel Gaudi AI Networking Software Stack" />
-      <br />
-      <b>Intel Gaudi AI Networking Software Stack</b>
-    </td>
-  </tr>
-</table>
-
-
 <!-- Bottom Images Section - Stacked Vertically -->
 <table align="center">
   <!-- First Image: Platform -->
   <tr>
     <td align="center">
-      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Guadi_AI_Platform_with_Built_in_RoCE_v2_Network.png" width="80%" alt="Intel Gaudi AI Platform with Built-in RoCE v2 Network" />
+      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Guadi_AI_Platform_with_Built_in_RoCE_v2_Network.png" width="50%" alt="Intel Gaudi AI Platform with Built-in RoCE v2 Network" />
       <br />
       <b>Intel Gaudi AI Platform with Built-in RoCE v2</b>
     </td>
@@ -497,7 +479,7 @@ Guadi AI Platform with Built in RoCE v2 Network
   <!-- Second Image: Software Stack -->
   <tr>
     <td align="center">
-      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Intel_Gaudi_AI_Networking_Software_Stack.png" width="80%" alt="Intel Gaudi AI Networking Software Stack" />
+      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Intel_Gaudi_AI_Networking_Software_Stack.png" width="60%" alt="Intel Gaudi AI Networking Software Stack" />
       <br />
       <b>Intel Gaudi AI Networking Software Stack</b>
     </td>
