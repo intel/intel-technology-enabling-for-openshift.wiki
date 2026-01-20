@@ -465,36 +465,10 @@ with the discrete NIC solution.
 ## Intel Gaudi AI Network Hardware and Software Stack Overview
 
 To achieve the best performance, we have applied the seamless software-hardware optimization strategy. The full-stack software is specifically optimized for the hardware with reference to the mainstream networking hardware and software solutions as mentioned above.  
-<table border="0">
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Guadi_AI_Platform_with_Built_in_RoCE_v2_Network.png" width="80%" alt="Guadi AI Platform with Built in RoCE v2 Network" />
-      <br />
-      <b>Guadi AI Platform with Built in RoCE v2 Network</b>
-    </td>
-    <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Intel_Gaudi_AI_Networking_Software_Stack.png" width="100%" alt="Intel Gaudi AI Networking Software Stack" />
-      <br />
-      <b>Intel Gaudi AI Networking Software Stack</b>
-    </td>
-  </tr>
-</table>
-
-<table border="0" align="center">
-  <!-- Top Image -->
-  <tr>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Guadi_AI_Platform_with_Built_in_RoCE_v2_Network.png" width="60%" alt="Guadi AI Platform with Built in RoCE v2 Network" />
-      <br />
-      <b>Guadi AI Platform with Built in RoCE v2 Network</b>
-      <br /><br /> <!-- Added some spacing between the items -->
-    </td>
-  </tr>
-
   <!-- Bottom Image -->
   <tr>
     <td align="center">
-      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Intel_Gaudi_AI_Networking_Software_Stack.png" width="60%" alt="Intel Gaudi AI Networking Software Stack" />
+      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Intel_Gaudi_AI_Networking_Software_Stack.png" width="70%" alt="Intel Gaudi AI Networking Software Stack" />
       <br />
       <b>Intel Gaudi AI Networking Software Stack</b>
     </td>
