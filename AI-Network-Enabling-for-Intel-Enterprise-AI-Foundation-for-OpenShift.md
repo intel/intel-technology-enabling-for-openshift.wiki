@@ -484,7 +484,7 @@ To achieve the best performance, we have applied the seamless software-hardware 
   <!-- Top Image -->
   <tr>
     <td align="center">
-      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Guadi_AI_Platform_with_Built_in_RoCE_v2_Network.png" width="80%" alt="Guadi AI Platform with Built in RoCE v2 Network" />
+      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Guadi_AI_Platform_with_Built_in_RoCE_v2_Network.png" width="60%" alt="Guadi AI Platform with Built in RoCE v2 Network" />
       <br />
       <b>Guadi AI Platform with Built in RoCE v2 Network</b>
       <br /><br /> <!-- Added some spacing between the items -->
@@ -494,7 +494,7 @@ To achieve the best performance, we have applied the seamless software-hardware 
   <!-- Bottom Image -->
   <tr>
     <td align="center">
-      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Intel_Gaudi_AI_Networking_Software_Stack.png" width="80%" alt="Intel Gaudi AI Networking Software Stack" />
+      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Intel_Gaudi_AI_Networking_Software_Stack.png" width="60%" alt="Intel Gaudi AI Networking Software Stack" />
       <br />
       <b>Intel Gaudi AI Networking Software Stack</b>
     </td>
