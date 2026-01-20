@@ -484,31 +484,25 @@ Guadi AI Platform with Built in RoCE v2 Network
 </table>
 
 
-
-
-
-
-
-
-
-
-
-
-  <!-- Bottom Image -->
+<!-- Bottom Images Section - Stacked Vertically -->
+<table align="center">
+  <!-- First Image: Platform -->
   <tr>
     <td align="center">
-      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Guadi_AI_Platform_with_Built_in_RoCE_v2_Network.png" width="70%" alt="Guadi AI Platform with Built in RoCE v2 Network" />
+      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Guadi_AI_Platform_with_Built_in_RoCE_v2_Network.png" width="80%" alt="Intel Gaudi AI Platform with Built-in RoCE v2 Network" />
       <br />
-      <b>Intel Gaudi AI Networking Software Stack</b>
+      <b>Intel Gaudi AI Platform with Built-in RoCE v2</b>
     </td>
+  </tr>
+  <!-- Second Image: Software Stack -->
+  <tr>
     <td align="center">
-      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Intel_Gaudi_AI_Networking_Software_Stack.png" width="70%" alt="Intel Gaudi AI Networking Software Stack" />
+      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Intel_Gaudi_AI_Networking_Software_Stack.png" width="80%" alt="Intel Gaudi AI Networking Software Stack" />
       <br />
       <b>Intel Gaudi AI Networking Software Stack</b>
     </td>
   </tr>
 </table>
-
 
 **The Core: Habana Collective Communications Library (HCCL)**
 
