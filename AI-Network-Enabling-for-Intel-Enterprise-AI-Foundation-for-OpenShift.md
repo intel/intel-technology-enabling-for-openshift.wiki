@@ -465,8 +465,42 @@ with the discrete NIC solution.
 ## Intel Gaudi AI Network Hardware and Software Stack Overview
 
 To achieve the best performance, we have applied the seamless software-hardware optimization strategy. The full-stack software is specifically optimized for the hardware with reference to the mainstream networking hardware and software solutions as mentioned above.  
+
+Guadi AI Platform with Built in RoCE v2 Network
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Guadi_AI_Platform_with_Built_in_RoCE_v2_Network.png" width="90%" alt="Intel Gaudi AI Platform with Built-in RoCE v2 Network" />
+      <br />
+      <b>Intel Gaudi AI Platform with Built-in RoCE v2</b>
+    </td>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Intel_Gaudi_AI_Networking_Software_Stack.png" width="90%" alt="Intel Gaudi AI Networking Software Stack" />
+      <br />
+      <b>Intel Gaudi AI Networking Software Stack</b>
+    </td>
+  </tr>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
   <!-- Bottom Image -->
   <tr>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Guadi_AI_Platform_with_Built_in_RoCE_v2_Network.png" width="70%" alt="Guadi AI Platform with Built in RoCE v2 Network" />
+      <br />
+      <b>Intel Gaudi AI Networking Software Stack</b>
+    </td>
     <td align="center">
       <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Intel_Gaudi_AI_Networking_Software_Stack.png" width="70%" alt="Intel Gaudi AI Networking Software Stack" />
       <br />
@@ -480,7 +514,7 @@ To achieve the best performance, we have applied the seamless software-hardware 
 
 The core of the Gaudi network stack is the **Habana Collective
 Communications Library (HCCL)**. Functionally analogous to NVIDIA's
-NCCL, HCCL provides industry-standard collective communication
+NCCL, HCCL provide industry-standard collective communication
 primitives essential for parallel computing algorithms such as Data
 Parallelism (DP), Tensor Parallelism (TP), and Pipeline Parallelism
 (PP). These primitives are critical for both LLM training and
