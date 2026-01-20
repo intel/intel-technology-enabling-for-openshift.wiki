@@ -462,19 +462,23 @@ with the discrete NIC solution.
   <p><b>Grand Teton Platform</b></p>
 </div>
 
+
+
+
+## Intel Gaudi AI Network Hardware and Software Stack Overview
+
+To achieve the best performance, we have applied the seamless software-hardware optimization strategy. The full-stack software is specifically optimized for the hardware with reference to the mainstream networking hardware and software solutions as mentioned above.  
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Guadi_AI_Platform_with_Built_in_RoCE_v2_Network.png" 
-       width="700" 
+       width="500" 
        alt="Guadi AI Platform with Built in RoCE v2 Network" />
   <p><b>Guadi AI Platform with Built in RoCE v2 Network</b></p>
 </div>
 
-
-## Intel Gaudi AI Network Software Stack Overview 
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Intel_Gaudi_AI_Networking_Software_Stack.png" 
-       width="700" 
+       width="600" 
        alt="Intel Gaudi AI Networking Software Stack" />
   <p><b>Intel Gaudi AI Networking Software Stack</b></p>
 </div>
