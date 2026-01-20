@@ -479,7 +479,7 @@ To achieve the best performance, we have applied the seamless software-hardware 
   <!-- Second Image: Software Stack -->
   <tr>
     <td align="center">
-      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Intel_Gaudi_AI_Networking_Software_Stack.png" width="70%" alt="Intel Gaudi AI Networking Software Stack" />
+      <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Intel_Gaudi_AI_Networking_Software_Stack.png" width="80%" alt="Intel Gaudi AI Networking Software Stack" />
       <br />
       <b>Intel Gaudi AI Networking Software Stack</b>
     </td>
