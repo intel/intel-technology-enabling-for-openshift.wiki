@@ -286,7 +286,7 @@ and saturating the available network bandwidth.
 
 A collective communication operation is composed of three primary
 actions: **Receiving**, **Sending**, and **Computing**. To achieve peak
-performance, NCCL must orchestrate these actions by balancing available
+performance and avoid the bubble bottleneck, NCCL must orchestrate these actions by balancing available
 computing and transport resources.
 
 NCCL organizes these operations through **Channels**. A channel is a
