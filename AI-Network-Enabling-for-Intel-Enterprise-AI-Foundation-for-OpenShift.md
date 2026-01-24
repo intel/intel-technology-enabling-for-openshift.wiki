@@ -271,16 +271,14 @@ Gaudi is the first AI accelerator on the market to feature built-in
 on-chip RoCEv2 engines.
 
 **1. Elimination of the PCIe Bottleneck for Scale-out Network**  
-Unlike GPU architectures that rely on discrete NICs (e.g., NVIDIA with
-Mellanox), Gaudi integrates RDMA over Converged Ethernet (RoCEv2)
-engines directly onto the accelerator die. In discrete setups, data must
-traverse the PCIe bus, contending with storage (NVMe) traffic and
-incurring protocol overhead—even with optimizations like GPUDirect.
-Gaudi’s on-chip design allows massive AI data streams to move directly
-between the Network Engines and Compute Units (TPC/MME) via internal DMA
-channels. This completely bypasses the PCIe bus, delivering high
-bandwidth with low, deterministic latency critical for the
-synchronization required in parallel computing.
+Unlike GPU architectures that rely on discrete NICs (e.g., NVIDIA with Mellanox), Gaudi integrates RDMA over Converged Ethernet (RoCEv2) engines directly onto the accelerator die. In discrete setups, data must traverse the PCIe bus, contending with storage (NVMe) traffic and incurring protocol overhead—even with optimizations like GPUDirect. Gaudi’s on-chip design allows massive AI data streams to move directly between the Network Engines and Compute Units (TPC/MME) via internal DMA channels. This completely bypasses the PCIe bus, delivering high bandwidth with low, deterministic latency critical for the synchronization required in parallel computing.
+<img width="959" height="123" alt="image" src="https://github.com/user-attachments/assets/1a4fe2b8-26cd-455b-97e5-16191fea7ded" />
+
+** PCIe Read Write Asymmetry Issue **
+
+From the diagram Intel Gaudi AI Platform with Built-in RoCE_v2 below, after the initialization of the GPU network by HCCL and feeding the model and data stream from NVMe and front-end host network, the Collective Communication messages for training and inference will only be transported in the built-in RoCE-engine network and bypassing the PCIe bus. Only send back the result to the CPU or save it into MVMe storage.
+
+This built-in RDMA engine with GPU eliminated the unidirectional flows limitation from GPUDirect RDMA over PCI-e READ/WRTE operations when RDMA Nic -> GPU using PCI-e Write performance is much better than the RDMA NiC <- GPU using PCI-e READ. And of course, if NIC and GPU are under different NUMA, and using UPI/InfiniFabric things will be even worse.[]
 
 **2. Unified "Single-Fabric" Architecture**  
 Gaudi uniquely utilizes standard Ethernet for both scale-up
@@ -617,3 +615,4 @@ To Be Added
 3.  [A Deep Dive into RDMA (RoCE-v2) Networking for Intel Enterprise
     AI Foundation for
     OpenShift](https://github.com/intel/intel-technology-enabling-for-openshift/wiki/A-Deep-Dive-into-RDMA-(RoCE%E2%80%90v2)-Networking-for-Intel-Enterprise-AI-Foundation-for-OpenShift)
+4. [NCCL GitHub Issue #578: Ring AllReduce performance discrepancy](https://github.com/NVIDIA/nccl/issues/578)
