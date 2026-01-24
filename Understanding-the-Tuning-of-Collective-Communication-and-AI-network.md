@@ -7,7 +7,7 @@ to the tuning of the NVIDIA Collective Communications Library (NCCL).
 A core design philosophy of NCCL is the allocation of just enough
 Cooperative Thread Arrays (CTAs) to saturate the bandwidth of available
 transports for large message sizes.In NCCL, if no enough CTAs are assigned to saturate the transport link,
-it is called **bubble**.  
+it is called **bubble bottleneck**.  
 
 
 However, without a precise understanding of how NCCL manages the
