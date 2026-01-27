@@ -323,7 +323,9 @@ buffers for sending and receiving operations. A specific CUDA Block
   channel. The capacity and behavior of this buffer depend on the chosen
   communication protocol: **Simple**, **LL (Low Latency)**,
   or **LL128**. Users can override the default buffer size via
-  the NCCL_BUFFERSIZE environment variable.
+  the NCCL_BUFFERSIZE environment variable. According to [6] 
+`For collectives we have a 4MB buffer cut into 8x 512K chunks indeed. AllReduce/Ring, Allgather, and ReduceScatter will send 2 chunks at a time (hence 1MB), while Broadcast, Reduce and AllReduce/Tree will use the 8 chunks independently.`
+`For point-to-point, and because those require much more memory to be able to talk to many peers at once in the context of an alltoall operation, we're reduced the FIFO size by a factor 4 (SENDRECV_SLICEFACTOR as you mention) to avoid using too much memory. Hence the 8x 128K chunks, as you could confirm with your experiment.`
 
 - **Outer Loop Iterations:** If the data assigned to a channel exceeds
   its buffer capacity, NCCL employs an "outer loop" mechanism. The data
@@ -498,3 +500,5 @@ C++](https://www.google.com/url?sa=E&q=https%3A%2F%2Fdocs.nvidia.com%2Fcuda%2Fcu
 
 \[5\] [NVIDIA Collective Communication Library (NCCL)
 Documentation](https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/index.html)
+
+\[6\] [NVIDIA Collective Communication Library (NCCL) gitHub issue # 544](https://github.com/NVIDIA/nccl/issues/544)
