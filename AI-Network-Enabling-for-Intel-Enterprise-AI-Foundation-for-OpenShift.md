@@ -405,6 +405,8 @@ benefits:
   ensures that training and inference jobs continue without
   interruption, significantly enhancing overall network resilience.
 
+- **Load Balance:** By utilizing a 3-ply network topology, HCCL naturally balances traffic across three independent networks via its scale-out RoCE NICs. This architecture resolves the throughput dilemma typically seen in collective communication: when per-channel chunk sizes fall below the 512 KiB FIFO buffer size, NIC transports send under-utilized buffers, degrading performance—particularly when multiple Queue Pairs (QPs) are used for ECMP[5]. Although libraries like NCCL attempt to fix this by reducing nChannels for small messages, this reduction limits QP scaling and degrades E-ECMP[6] efficiency. The 3-ply topology mitigates this trade-off by ensuring high utilization and effective load balancing across separate network planes.  
+
 - **Cost and Cabling Efficiency:** Building a non-blocking network for
   thousands of GPUs typically requires massive, expensive, chassis-based
   core switches. The 3-Ply approach allows data centers to build the
@@ -615,4 +617,9 @@ To Be Added
 3.  [A Deep Dive into RDMA (RoCE-v2) Networking for Intel Enterprise
     AI Foundation for
     OpenShift](https://github.com/intel/intel-technology-enabling-for-openshift/wiki/A-Deep-Dive-into-RDMA-(RoCE%E2%80%90v2)-Networking-for-Intel-Enterprise-AI-Foundation-for-OpenShift)
+
 4. [NCCL GitHub Issue #578: Ring AllReduce performance discrepancy](https://github.com/NVIDIA/nccl/issues/578)
+
+5. [Demystifying NCCL: An In-depth Analysis of GPU Communication Protocols and Algorithms](https://arxiv.org/abs/2507.04786)
+
+6. [RDMAoverEthernet for Distributed AI Training at Meta Scale](https://cs.stanford.edu/~keithw/sigcomm2024/sigcomm24-final246-acmpaginated.pdf)
