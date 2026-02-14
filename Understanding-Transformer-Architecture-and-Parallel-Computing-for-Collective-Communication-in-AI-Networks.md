@@ -552,7 +552,7 @@ operations moving parameters.
   <p><b>5D Parallelism and Collective Communication</b></p>
 </div>
 
-**Inference Considerations and Parallelism  **
+**Inference Considerations and Parallelism**
 Parallel computing and collective communication protocols play a pivotal
 role in LLM inference. Tensor Parallelism (TP), utilizing ReduceScatter
 (RS) and AllGather (AG) primitives, has become a standard in widespread
@@ -566,7 +566,7 @@ with Time To First Token (TTFT), Tokens Per Second (TPS),
 and Inter-Token Latency (ITL) serving as the primary performance
 benchmarks. Additionally, unlike the static nature of training,
 inference must robustly handle dynamic batch sizes and variable
-input/output sequence lengths.**  **
+input/output sequence lengths.
 Recently, the disaggregation of prefill and decoding nodes has proven to
 be a highly efficient architecture. **Point-to-Point (P2P)** primitives
 are naturally suited for transferring **Key-Value (KV) caches** between
