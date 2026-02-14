@@ -272,7 +272,7 @@ In forward or backward pass, since the weights of the model are split
 and distributed on different GPU. The **All-gather** Collective
 Communication primitive is used to gather the weights from all the GPUs,
 after the weights in a specific layer used, the gathered weights will be
-flushed right away to same the memory.
+flushed right away to save the memory.
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/uMartinXu/intel-technology-enabling-for-openshift/main/docs/images/Zero_Forward_Pass.png" 
